@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="screenshots/preview.png" alt="RetroMovie app preview" width="100%">
+  <img src="retro_ku.png" alt="RetroMovie app preview" width="100%">
 </p>
 
 <p align="center">
