@@ -97,8 +97,3 @@ Contributions are welcome! Fork the repo, create a feature branch, and open a pu
 - GitHub: [@RaajuPahlowan](https://github.com/RaajuPahlowan)
 - Blog: [dev.to/raajupahlowan](https://dev.to/raajupahlowan)
 
-## 📄 License
-
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
-
-> Movie posters and trademarks shown in the preview belong to their respective owners and are used for demonstration only.
